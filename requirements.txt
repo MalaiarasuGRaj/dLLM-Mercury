@@ -1,0 +1,14 @@
+# Core web framework
+streamlit>=1.28.0
+
+# HTTP requests and API communication
+requests>=2.31.0
+
+# Advanced PDF processing with image and table extraction
+PyMuPDF>=1.23.0
+
+# Image processing and handling
+Pillow>=10.0.0
+
+# Type hints support
+typing-extensions>=4.7.1
